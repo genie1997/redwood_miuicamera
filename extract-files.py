@@ -36,7 +36,8 @@ blob_fixups: blob_fixups_user_type = {
         .apktool_patch('patches'),
     'system/lib64/libcamera_algoup_jni.xiaomi.so': blob_fixup()
         .add_needed('libgui_shim_miuicamera.so')
-        .sig_replace('08 AD 40 F9', '08 A9 40 F9'),
+        .sig_replace('08 AD 40 F9', '08 A9 40 F9')
+        .sig_replace('F3 03 00 AA 91 10 00 94 1F 04 00 31', 'F3 03 00 AA 00 00 80 12 1F 04 00 31'),
     'system/lib64/libcamera_mianode_jni.xiaomi.so': blob_fixup()
         .add_needed('libgui_shim_miuicamera.so'),
     'system/lib64/libmicampostproc_client.so': blob_fixup()
